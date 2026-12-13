@@ -3,7 +3,7 @@
 Personal collection of Orca agent projects for sharing and reuse.
 
 Each top-level project directory is self-contained. The first project is
-`product-lead`, a controller-led orchestration skill for product decisions,
+`product-lead`, an Orca Bot for product decisions,
 architecture decisions, narrow low-cost worker tasks, evidence-based
 verification, integration, and recovery.
 
@@ -11,12 +11,13 @@ verification, integration, and recovery.
 
 | Project | Purpose |
 | --- | --- |
-| [`product-lead`](product-lead/) | Orca Bot profile and operating prompt for a product and architecture controller with tightly scoped engineering dispatches |
+| [`product-lead`](product-lead/) · [中文说明](product-lead/README.md) | Orca Bot profile and operating prompt for a product and architecture controller with tightly scoped engineering dispatches |
 
 ## Layout
 
 ```text
 product-lead/
+├── README.md
 ├── BOT-SETUP.md
 ├── SOUL.md
 ├── SKILL.md
