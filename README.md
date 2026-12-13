@@ -11,12 +11,14 @@ verification, integration, and recovery.
 
 | Project | Purpose |
 | --- | --- |
-| [`product-lead`](product-lead/) | Product and architecture controller with tightly scoped engineering dispatches |
+| [`product-lead`](product-lead/) | Orca Bot profile and operating prompt for a product and architecture controller with tightly scoped engineering dispatches |
 
 ## Layout
 
 ```text
 product-lead/
+├── BOT-SETUP.md
+├── SOUL.md
 ├── SKILL.md
 ├── product.md
 ├── architecture.md
